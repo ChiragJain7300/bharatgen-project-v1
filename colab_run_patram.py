@@ -16,10 +16,11 @@ import json
 import shutil
 from pathlib import Path
 
-import fitz  # PyMuPDF
+import os
+import pymupdf
 import torch
 from PIL import Image
-from transformers import AutoModelForImageTextToText, AutoProcessor
+from transformers import AutoModelForImageTextToText, AutoProcessor, BitsAndBytesConfig
 
 from auditor.extract import extract_dual_pass
 from auditor.patram import DiskCacheClient
@@ -30,7 +31,7 @@ MODEL_ID = "bharatgenai/Patram1.5-7B"
 
 def pdf_first_page_to_pil(pdf_path: Path, dpi: int = 180) -> Image.Image:
     """Render the first page of a PDF to an RGB PIL Image using PyMuPDF."""
-    doc = fitz.open(str(pdf_path))
+    doc = pymupdf.open(str(pdf_path))
     page = doc.load_page(0)
     pix = page.get_pixmap(dpi=dpi)
     img = Image.open(io.BytesIO(pix.tobytes("png"))).convert("RGB")
@@ -43,15 +44,31 @@ class PatramColabBackend:
 
     def __init__(self, model_id: str = MODEL_ID, *, max_new_tokens: int = 1024) -> None:
         self.max_new_tokens = max_new_tokens
+        hf_token = os.environ.get("HF_TOKEN") or None
         dtype = torch.bfloat16 if torch.cuda.is_available() and torch.cuda.is_bf16_supported() else torch.float16
-        print(f"Loading {model_id} ({dtype})...")
-        self.processor = AutoProcessor.from_pretrained(model_id, trust_remote_code=True)
-        self.model = AutoModelForImageTextToText.from_pretrained(
-            model_id,
-            torch_dtype=dtype,
-            device_map="auto",
-            trust_remote_code=True,
-        )
+        vram_gb = (torch.cuda.get_device_properties(0).total_memory / 1e9) if torch.cuda.is_available() else 0.0
+        use_4bit = torch.cuda.is_available() and vram_gb < 20.0
+        mode = "4-bit NF4" if use_4bit else str(dtype)
+        print(f"Loading {model_id} ({mode}, VRAM={vram_gb:.1f} GB)...")
+
+        self.processor = AutoProcessor.from_pretrained(model_id, trust_remote_code=True, token=hf_token)
+        load_kwargs: dict = {
+            "trust_remote_code": True,
+            "token": hf_token,
+        }
+        if use_4bit:
+            load_kwargs["quantization_config"] = BitsAndBytesConfig(
+                load_in_4bit=True,
+                bnb_4bit_quant_type="nf4",
+                bnb_4bit_compute_dtype=dtype,
+                bnb_4bit_use_double_quant=True,
+            )
+            load_kwargs["device_map"] = {"": 0}
+        else:
+            load_kwargs["torch_dtype"] = dtype
+            load_kwargs["device_map"] = {"": 0} if torch.cuda.is_available() else "cpu"
+
+        self.model = AutoModelForImageTextToText.from_pretrained(model_id, **load_kwargs)
         self.model.eval()
 
     def generate(self, image_bytes: bytes, prompt_version: str, prompt_text: str) -> str:
