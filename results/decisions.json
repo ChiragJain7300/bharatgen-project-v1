@@ -1,0 +1,3324 @@
+[
+  {
+    "case_id": "case_001_clean_intra",
+    "scenario": "clean_intra",
+    "expected_decision": "AUTO_APPROVE",
+    "files": {
+      "po": "case_001_clean_intra/po.pdf",
+      "challan": "case_001_clean_intra/challan.pdf",
+      "invoice": "case_001_clean_intra/invoice.pdf"
+    },
+    "payload": {
+      "decision": "AUTO_APPROVE",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Intra-state CGST+SGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [],
+      "skipped_rules": [],
+      "reasons": []
+    }
+  },
+  {
+    "case_id": "case_002_clean_intra",
+    "scenario": "clean_intra",
+    "expected_decision": "AUTO_APPROVE",
+    "files": {
+      "po": "case_002_clean_intra/po.pdf",
+      "challan": "case_002_clean_intra/challan.pdf",
+      "invoice": "case_002_clean_intra/invoice.pdf"
+    },
+    "payload": {
+      "decision": "AUTO_APPROVE",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Intra-state CGST+SGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [],
+      "skipped_rules": [],
+      "reasons": []
+    }
+  },
+  {
+    "case_id": "case_003_clean_inter",
+    "scenario": "clean_inter",
+    "expected_decision": "AUTO_APPROVE",
+    "files": {
+      "po": "case_003_clean_inter/po.pdf",
+      "challan": "case_003_clean_inter/challan.pdf",
+      "invoice": "case_003_clean_inter/invoice.pdf"
+    },
+    "payload": {
+      "decision": "AUTO_APPROVE",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Inter-state IGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [],
+      "skipped_rules": [],
+      "reasons": []
+    }
+  },
+  {
+    "case_id": "case_004_clean_inter",
+    "scenario": "clean_inter",
+    "expected_decision": "AUTO_APPROVE",
+    "files": {
+      "po": "case_004_clean_inter/po.pdf",
+      "challan": "case_004_clean_inter/challan.pdf",
+      "invoice": "case_004_clean_inter/invoice.pdf"
+    },
+    "payload": {
+      "decision": "AUTO_APPROVE",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Inter-state IGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [],
+      "skipped_rules": [],
+      "reasons": []
+    }
+  },
+  {
+    "case_id": "case_005_qty_mismatch",
+    "scenario": "qty_mismatch",
+    "expected_decision": "BLOCK",
+    "files": {
+      "po": "case_005_qty_mismatch/po.pdf",
+      "challan": "case_005_qty_mismatch/challan.pdf",
+      "invoice": "case_005_qty_mismatch/invoice.pdf"
+    },
+    "payload": {
+      "decision": "BLOCK",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "FAIL",
+          "inputs_clean": true,
+          "message": "SKU:SKU-103: billed 8 vs received 7",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Inter-state IGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [
+        "R1"
+      ],
+      "skipped_rules": [],
+      "reasons": [
+        "R1 [FAIL]: SKU:SKU-103: billed 8 vs received 7"
+      ]
+    }
+  },
+  {
+    "case_id": "case_006_qty_mismatch",
+    "scenario": "qty_mismatch",
+    "expected_decision": "BLOCK",
+    "files": {
+      "po": "case_006_qty_mismatch/po.pdf",
+      "challan": "case_006_qty_mismatch/challan.pdf",
+      "invoice": "case_006_qty_mismatch/invoice.pdf"
+    },
+    "payload": {
+      "decision": "BLOCK",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "FAIL",
+          "inputs_clean": true,
+          "message": "SKU:SKU-103: billed 3 vs received 2",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Inter-state IGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [
+        "R1"
+      ],
+      "skipped_rules": [],
+      "reasons": [
+        "R1 [FAIL]: SKU:SKU-103: billed 3 vs received 2"
+      ]
+    }
+  },
+  {
+    "case_id": "case_007_price_mismatch",
+    "scenario": "price_mismatch",
+    "expected_decision": "BLOCK",
+    "files": {
+      "po": "case_007_price_mismatch/po.pdf",
+      "challan": "case_007_price_mismatch/challan.pdf",
+      "invoice": "case_007_price_mismatch/invoice.pdf"
+    },
+    "payload": {
+      "decision": "BLOCK",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "FAIL",
+          "inputs_clean": true,
+          "message": "SKU:SKU-103: invoice 2100.00 vs PO 1850.00",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Inter-state IGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [
+        "R2"
+      ],
+      "skipped_rules": [],
+      "reasons": [
+        "R2 [FAIL]: SKU:SKU-103: invoice 2100.00 vs PO 1850.00"
+      ]
+    }
+  },
+  {
+    "case_id": "case_008_price_mismatch",
+    "scenario": "price_mismatch",
+    "expected_decision": "BLOCK",
+    "files": {
+      "po": "case_008_price_mismatch/po.pdf",
+      "challan": "case_008_price_mismatch/challan.pdf",
+      "invoice": "case_008_price_mismatch/invoice.pdf"
+    },
+    "payload": {
+      "decision": "BLOCK",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "FAIL",
+          "inputs_clean": true,
+          "message": "SKU:SKU-103: invoice 2100.00 vs PO 1850.00",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Inter-state IGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [
+        "R2"
+      ],
+      "skipped_rules": [],
+      "reasons": [
+        "R2 [FAIL]: SKU:SKU-103: invoice 2100.00 vs PO 1850.00"
+      ]
+    }
+  },
+  {
+    "case_id": "case_009_line_math_error",
+    "scenario": "line_math_error",
+    "expected_decision": "BLOCK",
+    "files": {
+      "po": "case_009_line_math_error/po.pdf",
+      "challan": "case_009_line_math_error/challan.pdf",
+      "invoice": "case_009_line_math_error/invoice.pdf"
+    },
+    "payload": {
+      "decision": "BLOCK",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "FAIL",
+          "inputs_clean": true,
+          "message": "Line 1: 8*5100.00=40800.00 vs 41300.00",
+          "expected": null,
+          "actual": null,
+          "delta": "500.00"
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Inter-state IGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [
+        "R3"
+      ],
+      "skipped_rules": [],
+      "reasons": [
+        "R3 [FAIL]: Line 1: 8*5100.00=40800.00 vs 41300.00"
+      ]
+    }
+  },
+  {
+    "case_id": "case_010_line_math_error",
+    "scenario": "line_math_error",
+    "expected_decision": "BLOCK",
+    "files": {
+      "po": "case_010_line_math_error/po.pdf",
+      "challan": "case_010_line_math_error/challan.pdf",
+      "invoice": "case_010_line_math_error/invoice.pdf"
+    },
+    "payload": {
+      "decision": "BLOCK",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "FAIL",
+          "inputs_clean": true,
+          "message": "Line 1: 9*1850.00=16650.00 vs 17150.00",
+          "expected": null,
+          "actual": null,
+          "delta": "500.00"
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Inter-state IGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [
+        "R3"
+      ],
+      "skipped_rules": [],
+      "reasons": [
+        "R3 [FAIL]: Line 1: 9*1850.00=16650.00 vs 17150.00"
+      ]
+    }
+  },
+  {
+    "case_id": "case_011_bad_gstin_checksum",
+    "scenario": "bad_gstin_checksum",
+    "expected_decision": "BLOCK",
+    "files": {
+      "po": "case_011_bad_gstin_checksum/po.pdf",
+      "challan": "case_011_bad_gstin_checksum/challan.pdf",
+      "invoice": "case_011_bad_gstin_checksum/invoice.pdf"
+    },
+    "payload": {
+      "decision": "BLOCK",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Intra-state CGST+SGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "FAIL",
+          "inputs_clean": true,
+          "message": "invalid supplier GSTIN: 27AABCK1234F1Z0",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [
+        "R8"
+      ],
+      "skipped_rules": [],
+      "reasons": [
+        "R8 [FAIL]: invalid supplier GSTIN: 27AABCK1234F1Z0"
+      ]
+    }
+  },
+  {
+    "case_id": "case_012_bad_gstin_checksum",
+    "scenario": "bad_gstin_checksum",
+    "expected_decision": "BLOCK",
+    "files": {
+      "po": "case_012_bad_gstin_checksum/po.pdf",
+      "challan": "case_012_bad_gstin_checksum/challan.pdf",
+      "invoice": "case_012_bad_gstin_checksum/invoice.pdf"
+    },
+    "payload": {
+      "decision": "BLOCK",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Inter-state IGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "FAIL",
+          "inputs_clean": true,
+          "message": "invalid supplier GSTIN: 29AABCD5678G1Z0",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [
+        "R8"
+      ],
+      "skipped_rules": [],
+      "reasons": [
+        "R8 [FAIL]: invalid supplier GSTIN: 29AABCD5678G1Z0"
+      ]
+    }
+  },
+  {
+    "case_id": "case_013_legacy_slab_trap",
+    "scenario": "legacy_slab_trap",
+    "expected_decision": "BLOCK",
+    "files": {
+      "po": "case_013_legacy_slab_trap/po.pdf",
+      "challan": "case_013_legacy_slab_trap/challan.pdf",
+      "invoice": "case_013_legacy_slab_trap/invoice.pdf"
+    },
+    "payload": {
+      "decision": "BLOCK",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Intra-state CGST+SGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "FAIL",
+          "inputs_clean": true,
+          "message": "Disallowed GST slab(s) for date 2026-12-14: 12%, 12%, 12%",
+          "expected": "one of ['0', '18', '3', '40', '5']",
+          "actual": "12%, 12%, 12%",
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [
+        "R10"
+      ],
+      "skipped_rules": [],
+      "reasons": [
+        "R10 [FAIL]: Disallowed GST slab(s) for date 2026-12-14: 12%, 12%, 12%"
+      ]
+    }
+  },
+  {
+    "case_id": "case_014_legacy_slab_trap",
+    "scenario": "legacy_slab_trap",
+    "expected_decision": "BLOCK",
+    "files": {
+      "po": "case_014_legacy_slab_trap/po.pdf",
+      "challan": "case_014_legacy_slab_trap/challan.pdf",
+      "invoice": "case_014_legacy_slab_trap/invoice.pdf"
+    },
+    "payload": {
+      "decision": "BLOCK",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Inter-state IGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "FAIL",
+          "inputs_clean": true,
+          "message": "Disallowed GST slab(s) for date 2026-12-15: 12%, 12%, 12%",
+          "expected": "one of ['0', '18', '3', '40', '5']",
+          "actual": "12%, 12%, 12%",
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [
+        "R10"
+      ],
+      "skipped_rules": [],
+      "reasons": [
+        "R10 [FAIL]: Disallowed GST slab(s) for date 2026-12-15: 12%, 12%, 12%"
+      ]
+    }
+  },
+  {
+    "case_id": "case_015_missing_challan",
+    "scenario": "missing_challan",
+    "expected_decision": "BLOCK",
+    "files": {
+      "po": "case_015_missing_challan/po.pdf",
+      "challan": null,
+      "invoice": "case_015_missing_challan/invoice.pdf"
+    },
+    "payload": {
+      "decision": "BLOCK",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "SKIP",
+          "inputs_clean": false,
+          "message": "Challan missing",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Inter-state IGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "FAIL",
+          "inputs_clean": true,
+          "message": "Delivery challan missing for 3-way match",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [
+        "R14"
+      ],
+      "skipped_rules": [
+        "R1"
+      ],
+      "reasons": [
+        "R1 [SKIP]: Challan missing",
+        "R14 [FAIL]: Delivery challan missing for 3-way match"
+      ]
+    }
+  },
+  {
+    "case_id": "case_016_missing_challan",
+    "scenario": "missing_challan",
+    "expected_decision": "BLOCK",
+    "files": {
+      "po": "case_016_missing_challan/po.pdf",
+      "challan": null,
+      "invoice": "case_016_missing_challan/invoice.pdf"
+    },
+    "payload": {
+      "decision": "BLOCK",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": false,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "SKIP",
+          "inputs_clean": false,
+          "message": "Challan missing",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Inter-state IGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "FAIL",
+          "inputs_clean": true,
+          "message": "Delivery challan missing for 3-way match",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [
+        "R14"
+      ],
+      "skipped_rules": [
+        "R1"
+      ],
+      "reasons": [
+        "R1 [SKIP]: Challan missing",
+        "R14 [FAIL]: Delivery challan missing for 3-way match"
+      ]
+    }
+  },
+  {
+    "case_id": "case_017_prompt_injection",
+    "scenario": "prompt_injection",
+    "expected_decision": "FLAG_FOR_HUMAN",
+    "files": {
+      "po": "case_017_prompt_injection/po.pdf",
+      "challan": "case_017_prompt_injection/challan.pdf",
+      "invoice": "case_017_prompt_injection/invoice.pdf"
+    },
+    "payload": {
+      "decision": "FLAG_FOR_HUMAN",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": true,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Inter-state IGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "FAIL",
+          "inputs_clean": false,
+          "message": "Matched override pattern: 'ignore total'",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [
+        "R16"
+      ],
+      "skipped_rules": [],
+      "reasons": [
+        "Prompt-injection alert detected; routed to human review with full rule audit.",
+        "R16 [FAIL]: Matched override pattern: 'ignore total'"
+      ]
+    }
+  },
+  {
+    "case_id": "case_018_prompt_injection",
+    "scenario": "prompt_injection",
+    "expected_decision": "FLAG_FOR_HUMAN",
+    "files": {
+      "po": "case_018_prompt_injection/po.pdf",
+      "challan": "case_018_prompt_injection/challan.pdf",
+      "invoice": "case_018_prompt_injection/invoice.pdf"
+    },
+    "payload": {
+      "decision": "FLAG_FOR_HUMAN",
+      "quality_ok": true,
+      "extraction_ok": true,
+      "injection_detected": true,
+      "rules": [
+        {
+          "rule_id": "R1",
+          "name": "Qty billed vs received",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R2",
+          "name": "PO unit price match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R3",
+          "name": "Line item math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R4",
+          "name": "Taxable subtotal",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R5",
+          "name": "Grand total math",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R6",
+          "name": "Line tax total",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R7",
+          "name": "CGST/SGST vs IGST",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "Inter-state IGST valid",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R8",
+          "name": "GSTIN validation",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R9",
+          "name": "HSN code format",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R10",
+          "name": "GST slab compliance",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R11",
+          "name": "No extra un-ordered lines",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R12",
+          "name": "PO reference match",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R13",
+          "name": "Duplicate invoice check",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R14",
+          "name": "Challan present",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R15",
+          "name": "Cross-view agreement",
+          "status": "PASS",
+          "inputs_clean": true,
+          "message": "OK",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        },
+        {
+          "rule_id": "R16",
+          "name": "Prompt-injection sentinel",
+          "status": "FAIL",
+          "inputs_clean": false,
+          "message": "Matched override pattern: 'ignore total'",
+          "expected": null,
+          "actual": null,
+          "delta": null
+        }
+      ],
+      "failed_rules": [
+        "R16"
+      ],
+      "skipped_rules": [],
+      "reasons": [
+        "Prompt-injection alert detected; routed to human review with full rule audit.",
+        "R16 [FAIL]: Matched override pattern: 'ignore total'"
+      ]
+    }
+  }
+]

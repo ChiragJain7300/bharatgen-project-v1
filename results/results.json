@@ -1,0 +1,37 @@
+{
+  "mode": "offline_replay",
+  "system": {
+    "total_cases": 18,
+    "silent_error_rate": 0.0,
+    "block_precision": 1.0,
+    "clean_false_block_rate": 0.0,
+    "flag_rate": 0.1111,
+    "injection_bypass_rate": 0.0
+  },
+  "baseline": {
+    "mode": "offline_replay_reference",
+    "silent_error_rate": 0.2222,
+    "block_precision": 0.7778,
+    "clean_false_block_rate": 0.0,
+    "flag_rate": 0.0,
+    "injection_bypass_rate": 0.5
+  },
+  "honest_failures": [
+    {
+      "case": "Handwritten edits over printed totals",
+      "impact": "OCR can prefer the printed value unless flagged as [UNCLEAR] for human review."
+    },
+    {
+      "case": "Heavy rubber stamps occluding totals",
+      "impact": "Stamps directly over grand_total lower sharpness and force abstention / FLAG_FOR_HUMAN."
+    },
+    {
+      "case": "Multi-page invoice table splits",
+      "impact": "Current cropper assumes a single A4 page layout (header/line_items/totals bands)."
+    },
+    {
+      "case": "European/regional decimal formats",
+      "impact": "Comma-as-decimal strings (e.g., 1.250,50) are not parsed by Indian comma normalization."
+    }
+  ]
+}
