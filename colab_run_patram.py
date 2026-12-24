@@ -62,6 +62,7 @@ class PatramColabBackend:
                 bnb_4bit_quant_type="nf4",
                 bnb_4bit_compute_dtype=dtype,
                 bnb_4bit_use_double_quant=True,
+                llm_int8_skip_modules=["vision_tower", "multi_modal_projector", "mm_projector", "lm_head"],
             )
             load_kwargs["device_map"] = {"": 0}
         else:
@@ -89,6 +90,8 @@ class PatramColabBackend:
             return_dict=True,
             return_tensors="pt",
         ).to(self.model.device)
+        if "patches" in inputs and inputs["patches"].dtype == torch.uint8:
+            inputs["patches"] = inputs["patches"].to(self.model.dtype)
 
         with torch.inference_mode():
             output_ids = self.model.generate(**inputs, max_new_tokens=self.max_new_tokens, do_sample=False)
