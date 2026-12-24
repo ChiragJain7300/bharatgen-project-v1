@@ -1,0 +1,39 @@
+# Versioned Patram 1.5 prompts.
+# IMPORTANT: Bump the version ID whenever changing a prompt so cache keys never collide.
+
+ocr3_v1:
+  version: "ocr3_v1"
+  purpose: "Full-page OCR 3.0 markdown/text extraction"
+  prompt: |
+    Transcribe all visible text, tables, headers, GSTINs, invoice numbers, dates,
+    quantities, prices, tax amounts, totals, and any handwritten notes or stamps on
+    this document accurately. Preserve row alignment. If a value is illegible or
+    missing, output [UNCLEAR] instead of guessing.
+
+kv_json_v1:
+  version: "kv_json_v1"
+  purpose: "Structured JSON key-value extraction with abstention"
+  prompt: |
+    Extract the document fields as strict JSON with keys:
+    doc_type, doc_number, po_reference, doc_date, supplier_name, supplier_gstin,
+    buyer_gstin, line_items (list of {sku, description, hsn, qty, unit_price, tax_rate, line_total}),
+    taxable_subtotal, cgst_amount, sgst_amount, igst_amount, grand_total, raw_notes.
+    If any field is missing, obscured, or unclear, set its value to null instead of guessing.
+    Return only valid JSON.
+
+crop_v1:
+  version: "crop_v1"
+  purpose: "Targeted high-resolution re-read of cropped header/totals/line-item band"
+  prompt: |
+    Read only the cropped document region carefully. Return exact text and numeric
+    values as printed. If any character or digit is obscured or illegible, output
+    [UNCLEAR]. Do not calculate or infer missing numbers.
+
+baseline_v1:
+  version: "baseline_v1"
+  purpose: "Fair single-prompt baseline comparing PO, Challan, and Invoice directly"
+  prompt: |
+    You are auditing three procurement documents: a Purchase Order (PO), a Delivery
+    Challan, and a Tax Invoice. Inspect all three images and decide whether the
+    invoice is VALID or INVALID for payment. Respond with JSON:
+    {"verdict": "VALID" | "INVALID", "reason": "<short explanation>"}.

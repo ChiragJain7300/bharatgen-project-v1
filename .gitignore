@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+.DS_Store
+
+# Generated synthetic data & local caches (re-generable via scripts)
+data/synthetic/
+data/cache/
