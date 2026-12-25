@@ -12,3 +12,8 @@ build/
 # Generated synthetic data & local caches (re-generable via scripts)
 data/synthetic/
 data/cache/
+
+# Local secrets (never commit API keys)
+.env
+.env.*
+!.env.example
