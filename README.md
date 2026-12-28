@@ -1,4 +1,4 @@
-# Procurement Auditor — Track 3: Zero Silent Errors
+# Overbill Sentinel — Track 3: Zero Silent Errors
 
 Built for the **Patram Innovision Hackathon 2026** (BharatGen / `bharatgenai/Patram1.5-7B`).
 
